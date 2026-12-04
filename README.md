@@ -7,18 +7,21 @@
 - 🔭 I’m currently working on improving my skills and building new projects.
 - 🌱 I’m currently diving deeper into **Next.js** and **TypeScript**.
 - 💬 Ask me about **JavaScript, TypeScript, React, Next.js**.
-- ⚡ Fun fact: I love writing clean code and learning new technologies.
 - 📫 How to reach me: **mohammedamized2006@gmail.com**
+- ⚡ Fun fact: I love writing clean code and learning new technologies.
 
 ---
 
 ### 🤝 Connect with me:
 <p align="left">
-  <a href="https://www.linkedin.com/in/mohammedamizyed1" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="mailto:mohammedamized2006@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.facebook.com/mohammedamized1" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://www.instagram.com/mohammedamized1" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
